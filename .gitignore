@@ -1,0 +1,21 @@
+# Datasets (download from source; do not commit)
+data/
+*.npz
+*.npy
+
+# Model checkpoints and large artifacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+*_MedVQA_Results/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

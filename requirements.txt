@@ -1,0 +1,17 @@
+# Dependencies for CrossGate-VQA (CrossDomain_MedVQA_Pipeline.ipynb)
+# NOTE: pin these to the exact versions from your working Colab runtime
+#       before publishing  ->  run `pip freeze > requirements.txt` there.
+torch
+torchvision
+timm
+transformers
+numpy
+pandas
+pillow
+scikit-learn
+statsmodels
+matplotlib
+opencv-python
+tqdm
+grad-cam
+nbformat
